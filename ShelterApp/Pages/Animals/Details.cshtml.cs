@@ -61,7 +61,8 @@ public class DetailsModel : PageModel
     public async Task<IActionResult> OnPostStatusAsync(int id, string status)
     {
         if (!CanManage) return Forbid();
-        if (!AnimalStatus.All.Contains(status)) return RedirectToPage(new { id });
+        if (!AnimalStatus.All.Contains(status)) 
+            return RedirectToPage(new { id });
 
         var a = await _db.Animals.FirstOrDefaultAsync(x => x.AnimalId == id);
         if (a == null) return NotFound();
