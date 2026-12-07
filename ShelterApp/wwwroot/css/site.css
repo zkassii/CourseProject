@@ -327,3 +327,111 @@ details.confirm {
     left: auto;
     right: 0;
 }
+
+/* ===== Страница отчетов ===== */
+
+.reports-page {
+    max-width: 820px;
+    margin: 0 auto;
+    padding-bottom: 2rem;
+}
+
+.reports-heading {
+    margin-bottom: 1.5rem;
+}
+
+    .reports-heading h1 {
+        margin-bottom: .7rem;
+    }
+
+.reports-line {
+    width: 55px;
+    height: 3px;
+    background: var(--c-primary);
+    border-radius: 5px;
+}
+
+.reports-card {
+    background: #fff;
+    border: 1px solid var(--c-border);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(95, 79, 138, .06);
+}
+
+.reports-card-header {
+    padding: 1.1rem 1.5rem;
+    background: var(--c-lavender);
+    border-bottom: 1px solid var(--c-border);
+}
+
+    .reports-card-header h5 {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+.reports-card-body {
+    padding: 1.75rem;
+}
+
+.reports-card .form-label {
+    font-weight: 500;
+    color: var(--c-text);
+}
+
+.reports-card .form-control,
+.reports-card .form-select {
+    min-height: 42px;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.reports-period {
+    padding: 1.1rem;
+    background: var(--c-bg);
+    border: 1px solid var(--c-border);
+    border-radius: 10px;
+}
+
+    .reports-period > .form-label {
+        margin-bottom: 1rem;
+    }
+
+    .reports-period .form-label.small {
+        font-weight: 400;
+    }
+
+.reports-hint {
+    margin-top: 1rem;
+    color: var(--c-primary-dark);
+    font-size: .82rem;
+}
+
+.reports-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--c-border);
+}
+
+    .reports-actions .btn {
+        min-height: 42px;
+        padding: .55rem 1.4rem;
+        transition: transform .2s, box-shadow .2s;
+    }
+
+        .reports-actions .btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(95, 79, 138, .18);
+        }
+
+@media (max-width: 576px) {
+    .reports-card-body {
+        padding: 1.1rem;
+    }
+
+    .reports-actions .btn {
+        width: 100%;
+    }
+}

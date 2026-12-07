@@ -1,43 +1,87 @@
 ﻿@page
 @model ShelterApp.Pages.Admin.ReportsModel
 @using ShelterApp.Services
-@{ ViewData["Title"] = "Отчеты"; }
+@{
+    ViewData["Title"] = "Отчеты";
+}
 
-<h1 class="mb-4">Отчеты</h1>
+<div class="reports-page">
+    <div class="reports-heading">
+        <h1>Отчеты</h1>
+        <div class="reports-line"></div>
+    </div>
 
-<div class="row">
-    <div class="col-md-8 col-lg-6">
-        <div class="card p-4">
+    <div class="reports-card">
+        <div class="reports-card-header">
+            <h5>Формирование отчета</h5>
+        </div>
+
+        <div class="reports-card-body">
             <form method="post">
-                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
 
-                <div class="mb-3">
+                <div class="mb-4">
                     <label class="form-label" for="ReportType">Вид отчета</label>
                     <select id="ReportType" name="ReportType" class="form-select">
                         @foreach (var t in ReportBuilder.Types)
                         {
-                            <option value="@t.Value" selected="@(Model.ReportType == t.Value)">@t.Text</option>
+                            <option value="@t.Value" selected="@(Model.ReportType == t.Value)">
+                                @t.Text
+                            </option>
                         }
                     </select>
                     <span asp-validation-for="ReportType" class="text-danger"></span>
                 </div>
 
-                <div class="row g-3 mb-1">
-                    <div class="col-6">
-                        <label asp-for="From" class="form-label">Период: с</label>
-                        <input asp-for="From" class="form-control" />
-                        <span asp-validation-for="From" class="text-danger"></span>
-                    </div>
-                    <div class="col-6">
-                        <label asp-for="To" class="form-label">по</label>
-                        <input asp-for="To" class="form-control" />
-                        <span asp-validation-for="To" class="text-danger"></span>
+                <div class="reports-period" id="reportsPeriod">
+                    <label class="form-label">Период формирования</label>
+
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label asp-for="From" class="form-label small text-muted">Начало периода</label>
+                            <input asp-for="From" class="form-control" />
+                            <span asp-validation-for="From" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <label asp-for="To" class="form-label small text-muted">Конец периода</label>
+                            <input asp-for="To" class="form-control" />
+                            <span asp-validation-for="To" class="text-danger"></span>
+                        </div>
                     </div>
                 </div>
-                <p class="text-muted small">Для отчета «Текущее количество животных» период не нужен.</p>
 
-                <button type="submit" class="btn btn-primary">Сформировать (.xlsx)</button>
+                <div class="reports-hint">
+                    Для отчета «Текущее количество животных» выбор периода не требуется.
+                </div>
+
+                <div class="reports-actions">
+                    <button type="submit" class="btn btn-primary">
+                        Сформировать отчет (.xlsx)
+                    </button>
+                </div>
             </form>
+            <script>
+                document.addEventListener("DOMContentLoaded", function () {
+                    const reportType = document.getElementById("ReportType");
+                    const period = document.getElementById("reportsPeriod");
+
+                    if (!reportType || !period) return;
+
+                    function updatePeriodVisibility() {
+                        const selectedText = reportType.options[
+                            reportType.selectedIndex
+                        ].text.trim().toLowerCase();
+
+                        const isCountReport = selectedText.includes("текущее количество животных");
+
+                        period.hidden = isCountReport;
+                    }
+
+                    reportType.addEventListener("change", updatePeriodVisibility);
+                    updatePeriodVisibility();
+                });
+            </script>
         </div>
     </div>
 </div>
