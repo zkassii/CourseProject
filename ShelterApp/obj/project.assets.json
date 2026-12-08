@@ -3436,11 +3436,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Павел\\Desktop\\курсовой\\CourseProject\\ShelterApp\\ShelterApp.csproj",
+      "projectUniqueName": "C:\\Users\\Павел\\Desktop\\курсовой\\ShelterApp\\ShelterApp\\ShelterApp.csproj",
       "projectName": "ShelterApp",
-      "projectPath": "C:\\Users\\Павел\\Desktop\\курсовой\\CourseProject\\ShelterApp\\ShelterApp.csproj",
+      "projectPath": "C:\\Users\\Павел\\Desktop\\курсовой\\ShelterApp\\ShelterApp\\ShelterApp.csproj",
       "packagesPath": "C:\\Users\\Павел\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Павел\\Desktop\\курсовой\\CourseProject\\ShelterApp\\obj\\",
+      "outputPath": "C:\\Users\\Павел\\Desktop\\курсовой\\ShelterApp\\ShelterApp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

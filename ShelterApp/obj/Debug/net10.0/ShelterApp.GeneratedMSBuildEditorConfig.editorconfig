@@ -20,117 +20,117 @@ build_property.TargetFrameworkVersion = v10.0
 build_property.EntryPointFilePath = 
 build_property.RootNamespace = ShelterApp
 build_property.RootNamespace = ShelterApp
-build_property.ProjectDir = C:\Users\Павел\Desktop\курсовой\CourseProject\ShelterApp\
+build_property.ProjectDir = C:\Users\Павел\Desktop\курсовой\ShelterApp\ShelterApp\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\Павел\Desktop\курсовой\CourseProject\ShelterApp
+build_property.MSBuildProjectDirectory = C:\Users\Павел\Desktop\курсовой\ShelterApp\ShelterApp
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Account/AccessDenied.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Account/AccessDenied.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxBY2Nlc3NEZW5pZWQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Account/Login.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Account/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxMb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Account/Logout.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Account/Logout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxMb2dvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Account/Register.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Account/Register.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Admin/Reports.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Admin/Reports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cUmVwb3J0cy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Admin/Users/Edit.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Admin/Users/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cVXNlcnNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Admin/Users/Index.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Admin/Users/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cVXNlcnNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Animals/Details.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Animals/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQW5pbWFsc1xEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Animals/Index.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Animals/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQW5pbWFsc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Error.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Index.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/MyRequests.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/MyRequests.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTXlSZXF1ZXN0cy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/NotFound.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/NotFound.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Privacy.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Staff/Animals/Edit.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Staff/Animals/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RhZmZcQW5pbWFsc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Staff/Animals/Index.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Staff/Animals/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RhZmZcQW5pbWFsc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Staff/Enclosures/Edit.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Staff/Enclosures/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RhZmZcRW5jbG9zdXJlc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Staff/Enclosures/Index.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Staff/Enclosures/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RhZmZcRW5jbG9zdXJlc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Staff/Requests/Index.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Staff/Requests/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RhZmZcUmVxdWVzdHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Vet/Records/Edit.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Vet/Records/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmV0XFJlY29yZHNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Vet/Records/Index.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Vet/Records/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmV0XFJlY29yZHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/_ViewImports.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/_ViewStart.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Shared/_Confirm.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Shared/_Confirm.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9Db25maXJtLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = b-nljokubw75
 
-[C:/Users/Павел/Desktop/курсовой/CourseProject/ShelterApp/Pages/Shared/_Layout.cshtml]
+[C:/Users/Павел/Desktop/курсовой/ShelterApp/ShelterApp/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-h6u18t3dul
